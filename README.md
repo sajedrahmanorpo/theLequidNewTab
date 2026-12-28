@@ -8,6 +8,25 @@
 
 <p align="center"><a href="https://liquidnewtab-mu.vercel.app/">Live preview</a></p>
 
+<p align="center">
+  English
+</p>
+
+<p align="center">
+  <img alt="Chrome extension" src="https://img.shields.io/badge/Chrome-extension-20303c">
+  <img alt="Liquid Glass" src="https://img.shields.io/badge/Liquid%20Glass-e4573d">
+</p>
+
+<p align="center">
+  <a href="https://liquidnewtab-mu.vercel.app/">
+    <img alt="Live preview" src="https://img.shields.io/badge/Live%20preview-e4573d?style=for-the-badge">
+  </a>
+  <a href="https://github.com/sajedrahmanorpo/theLequidNewTab/archive/refs/heads/main.zip">
+    <img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-20303c?style=for-the-badge">
+  </a>
+</p>
+
+
 ## What it does
 
 Every new tab opens to a calm glass home screen instead of the default blank page:
