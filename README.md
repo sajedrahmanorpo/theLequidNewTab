@@ -8,6 +8,7 @@
 
 <p align="center"><a href="https://liquidnewtab-mu.vercel.app/">Live preview</a></p>
 
+
 <p align="center">
   English
 </p>
@@ -25,7 +26,6 @@
     <img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-20303c?style=for-the-badge">
   </a>
 </p>
-
 
 ## What it does
 
@@ -76,3 +76,5 @@ Chrome Manifest V3.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Made by Sajed Rahman
